@@ -487,7 +487,7 @@ def build_home(site: dict, pubs: list, news: list, posts: list) -> str:
         for n in news)
 
     selected = "".join(publication_card(p, site["name"], compact=True)
-                       for p in pubs[:3])
+                       for p in pubs[:4])
 
     return f"""{hero}
 <section class="section intro">
