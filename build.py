@@ -665,7 +665,7 @@ def main() -> int:
     art = read_json("art.json")
     posts = load_posts()
 
-    pubs.sort(key=lambda p: (-p["year"], p["title"]))
+    pubs.sort(key=lambda p: -p["year"])  # stable: file order within a year
 
     if OUT.exists():
         shutil.rmtree(OUT)
