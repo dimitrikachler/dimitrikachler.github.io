@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12",
+    "text": "**Reasoning Core** accepted at **EACL 2027**. Broad procedural data for reasoning training.",
+    "accent": "mint"
+  },
+  {
+    "date": "2026-11",
+    "text": "New preprint: **Certify What You Plant**, on shortcut-free proof depth in logical reasoning data.",
+    "accent": "peach"
+  },
+  {
     "date": "2026-06",
     "text": "**Influcoder** accepted at **AACL 2026**. Influence-based data attribution, cheap enough to run at dataset scale.",
     "accent": "lav"

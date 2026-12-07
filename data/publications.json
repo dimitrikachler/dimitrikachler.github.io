@@ -38,8 +38,8 @@
       "Valentin Lacombe",
       "Dimitri Kachler"
     ],
-    "venue": "arXiv preprint",
-    "status": "preprint",
+    "venue": "EACL 2027",
+    "status": "accepted",
     "year": 2026,
     "accent": "mint",
     "tags": [
@@ -64,6 +64,38 @@
       {
         "label": "Dataset",
         "href": "https://huggingface.co/datasets/sileod/reasoning_core"
+      }
+    ]
+  },
+  {
+    "title": "Certify What You Plant: Shortcut-Free Proof Depth in Logical Reasoning Data",
+    "authors": [
+      "Baptiste Juran",
+      "Dimitri Kachler",
+      "Damien Sileo"
+    ],
+    "venue": "arXiv preprint",
+    "status": "preprint",
+    "year": 2026,
+    "accent": "peach",
+    "tags": [
+      "procedural data",
+      "logical reasoning",
+      "evaluation"
+    ],
+    "abstract": "The stated depth of procedurally generated logic problems often overstates what solving them actually requires. We measure the steps every proof must take, the shortest proof, the number of minimal proofs and the indispensable premises, with certificates checked independently. Audits of eight datasets reveal shortcuts in ProofWriter, Blocksworld, FLD×2 and ZebraLogic. We then build problems whose every proof has a requested structure; training on mixtures of these certified problems transfers better than FLD×2-style data for Qwen3 models from 0.6B to 8B.",
+    "links": [
+      {
+        "label": "arXiv",
+        "href": "https://arxiv.org/abs/2611.33303"
+      },
+      {
+        "label": "PDF",
+        "href": "https://arxiv.org/pdf/2611.33303"
+      },
+      {
+        "label": "Code",
+        "href": "https://github.com/sileod/semforge"
       }
     ]
   },
