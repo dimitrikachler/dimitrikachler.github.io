@@ -1,73 +1,5 @@
 [
   {
-    "title": "Influcoder: Distilling Decoders' Gradient Influence Rankings into an Encoder for Data Attribution",
-    "authors": [
-      "Dimitri Kachler",
-      "Damien Sileo",
-      "Pascal Denis"
-    ],
-    "venue": "AACL 2026",
-    "status": "accepted",
-    "year": 2026,
-    "accent": "lav",
-    "tags": [
-      "data attribution",
-      "influence functions",
-      "efficiency"
-    ],
-    "abstract": "Influence functions estimate how individual training samples precondition a model's outputs, but they are too slow and too storage-hungry to run over large corpora. Influcoder distills decoder gradient influence rankings into a small encoder, making influence-based data attribution cheap enough to use at dataset scale.",
-    "links": [
-      {
-        "label": "arXiv",
-        "href": "https://arxiv.org/abs/2606.13668"
-      },
-      {
-        "label": "PDF",
-        "href": "https://arxiv.org/pdf/2606.13668"
-      },
-      {
-        "label": "Code",
-        "href": "https://github.com/dkachlerinria/influcoder"
-      }
-    ]
-  },
-  {
-    "title": "Reasoning Core: Designing Broad Procedural Data for Completion-Supervised Reasoning Training",
-    "authors": [
-      "Damien Sileo",
-      "Valentin Lacombe",
-      "Dimitri Kachler"
-    ],
-    "venue": "EACL 2027",
-    "status": "accepted",
-    "year": 2026,
-    "accent": "mint",
-    "tags": [
-      "procedural data",
-      "reasoning",
-      "post-training"
-    ],
-    "abstract": "A collection of 50 procedural generators spanning mathematics, logic, planning, state tracking, formal languages, structured data, games, causality and code, each with semantic scorers, difficulty controls and task evaluators. Under a matched completion-supervised protocol it outperforms Procedural Warmup, Reasoning Gym and SynLogic on DROP, LogiQA and ARC-Challenge.",
-    "links": [
-      {
-        "label": "arXiv",
-        "href": "https://arxiv.org/abs/2608.05148"
-      },
-      {
-        "label": "PDF",
-        "href": "https://arxiv.org/pdf/2608.05148"
-      },
-      {
-        "label": "Code",
-        "href": "https://github.com/sileod/reasoning-core"
-      },
-      {
-        "label": "Dataset",
-        "href": "https://huggingface.co/datasets/sileod/reasoning_core"
-      }
-    ]
-  },
-  {
     "title": "Certify What You Plant: Shortcut-Free Proof Depth in Logical Reasoning Data",
     "authors": [
       "Baptiste Juran",
@@ -77,6 +9,7 @@
     "venue": "arXiv preprint",
     "status": "preprint",
     "year": 2026,
+    "date": "2026-11",
     "accent": "peach",
     "tags": [
       "procedural data",
@@ -108,6 +41,7 @@
     "venue": "arXiv preprint",
     "status": "preprint",
     "year": 2026,
+    "date": "2026-09",
     "accent": "sky",
     "tags": [
       "benchmark",
@@ -135,6 +69,76 @@
     ]
   },
   {
+    "title": "Reasoning Core: Designing Broad Procedural Data for Completion-Supervised Reasoning Training",
+    "authors": [
+      "Damien Sileo",
+      "Valentin Lacombe",
+      "Dimitri Kachler"
+    ],
+    "venue": "EACL 2027",
+    "status": "accepted",
+    "year": 2026,
+    "date": "2026-08",
+    "accent": "mint",
+    "tags": [
+      "procedural data",
+      "reasoning",
+      "post-training"
+    ],
+    "abstract": "A collection of 50 procedural generators spanning mathematics, logic, planning, state tracking, formal languages, structured data, games, causality and code, each with semantic scorers, difficulty controls and task evaluators. Under a matched completion-supervised protocol it outperforms Procedural Warmup, Reasoning Gym and SynLogic on DROP, LogiQA and ARC-Challenge.",
+    "links": [
+      {
+        "label": "arXiv",
+        "href": "https://arxiv.org/abs/2608.05148"
+      },
+      {
+        "label": "PDF",
+        "href": "https://arxiv.org/pdf/2608.05148"
+      },
+      {
+        "label": "Code",
+        "href": "https://github.com/sileod/reasoning-core"
+      },
+      {
+        "label": "Dataset",
+        "href": "https://huggingface.co/datasets/sileod/reasoning_core"
+      }
+    ]
+  },
+  {
+    "title": "Influcoder: Distilling Decoders' Gradient Influence Rankings into an Encoder for Data Attribution",
+    "authors": [
+      "Dimitri Kachler",
+      "Damien Sileo",
+      "Pascal Denis"
+    ],
+    "venue": "AACL 2026",
+    "status": "accepted",
+    "year": 2026,
+    "date": "2026-06",
+    "accent": "lav",
+    "tags": [
+      "data attribution",
+      "influence functions",
+      "efficiency"
+    ],
+    "abstract": "Influence functions estimate how individual training samples precondition a model's outputs, but they are too slow and too storage-hungry to run over large corpora. Influcoder distills decoder gradient influence rankings into a small encoder, making influence-based data attribution cheap enough to use at dataset scale.",
+    "links": [
+      {
+        "label": "arXiv",
+        "href": "https://arxiv.org/abs/2606.13668"
+      },
+      {
+        "label": "PDF",
+        "href": "https://arxiv.org/pdf/2606.13668"
+      },
+      {
+        "label": "Code",
+        "href": "https://github.com/dkachlerinria/influcoder"
+      }
+    ]
+  },
+  {
     "title": "Open-Endedness Induced Through a Predator-Prey Scenario Using Modular Robots",
     "authors": [
       "Dimitri Kachler",
@@ -143,6 +147,7 @@
     "venue": "IEEE SSCI 2023",
     "status": "published",
     "year": 2023,
+    "date": "2023-09",
     "accent": "peach",
     "tags": [
       "evolutionary robotics",
